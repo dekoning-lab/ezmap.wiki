@@ -1,3 +1,7 @@
 Welcome to the viral-metagen wiki!
 
-This wiki is designed to allow for the proper setup of VMAP.
+This wiki will cover:
+* VMAP Setup
+* Modifiable Parameters
+* Usage
+* Expected Output
