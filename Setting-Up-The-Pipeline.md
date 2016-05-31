@@ -17,8 +17,17 @@ This page covers how to do a basic setup of the pipeline to get up and running.
    ```
    sudo sh setup.sh
    ```
+5. Download the blast database that your going to be using with EzMap.
+
+&nbsp;&nbsp;&nbsp;&nbsp;[FTP Link - NCBI Database of Viral Genomes](ftp://ftp.ncbi.nlm.nih.gov/refseq/release/viral/)
+
+&nbsp;&nbsp;&nbsp;&nbsp;OR
+
+&nbsp;&nbsp;&nbsp;&nbsp;http://www.ncbi.nlm.nih.gov/genome/viruses/
 <br />
 
+
+***
 ###Before Running the Pipeline
 Make sure that all of the fastq files you want to process are in one folder.
 ```
@@ -40,7 +49,7 @@ Root/
 --- Sample2-2.fastq
 --- Sample2-3.fastq
 ```
-
+***
 ### Running the pipeline
 Once you have completed the setup use the following command to run the pipeline:
 
@@ -73,4 +82,3 @@ Queueing step 5-3...
 All required jobs have been created and queued for /pathToSamples/Saliva/...
 EXITING...
 ```
-
